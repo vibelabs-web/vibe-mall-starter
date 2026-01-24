@@ -1,0 +1,28 @@
+{
+  "name": "Vibe Mall (Rails 8)",
+  "image": "mcr.microsoft.com/devcontainers/ruby:3.3",
+  "features": {
+    "ghcr.io/devcontainers/features/sqlite:1": {},
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "editor.formatOnSave": true
+      },
+      "extensions": [
+        "Shopify.ruby-lsp",
+        "castwide.solargraph",
+        "misogi.ruby-rubocop",
+        "KoichiSasada.vscode-rdbg",
+        "kaiwood.endwise",
+        "eamodio.gitlens"
+      ]
+    }
+  },
+  "postCreateCommand": "gem install rails",
+  "forwardPorts": [3000],
+  "remoteUser": "vscode"
+}
